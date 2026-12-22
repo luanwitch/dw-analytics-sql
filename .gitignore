@@ -1,0 +1,26 @@
+# Credenciais e ambiente local
+.env
+.env.*
+!.env.example
+
+# Python / Virtualenv / Testes
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Dados gerados e logs
+data/
+*.csv
+*.parquet
+*.sql.out
+*.log
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
